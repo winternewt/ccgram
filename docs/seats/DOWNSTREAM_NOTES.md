@@ -1,9 +1,12 @@
 # Downstream seat — notes
 
-State as of 2026-10-25, written at a host move: the seat stood down on its old host and was taken
-on the person's workstation the same day. Nothing in flight lived only on the old host; what was there
-is reproducible from the steps below. First start there: fetched, `upstream-main` already at
-`upstream/main` (`36a6efa`), no tag past `v4.18.1`.
+State as of 2026-11-29 (a reset at 170,000 tokens): the marker `main` is on upstream `v4.25.0` (merge
+`f2b13a84`), live on the bot and checked; no newer upstream tag. Nothing is in flight: no merge, no gate,
+no desk question waiting on the person but #314 (the lost-topics upstream post, the person's exact text).
+The kit pin is v0.1.300; v0.1.301 waits for the daily batch on 2026-11-30 19:57 CET. Reflect lines fall due from
+2026-11-30 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
+the person's to delete. The workstation's `/data` (ntfs3) lost this file's content once (2026-11-28, all NUL,
+restored from git): after a write here, check `git hash-object` against HEAD.
 
 ## Upstream
 
