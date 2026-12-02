@@ -1,6 +1,6 @@
 # Downstream seat — notes
 
-State as of 2026-12-01 (a reset at 170,000 tokens): the marker `main` is on upstream `v4.25.0` (merge
+State as of 2026-12-02 (a reset at 170,000 tokens): the marker `main` is on upstream `v4.25.0` (merge
 `f2b13a84`), live on the bot and checked; no newer upstream tag (fetched 2026-12-01; `upstream-main` on origin
 at `ce4c307a`, two chore commits past the tag). Nothing is in flight: no merge, no gate,
 no desk question waiting on the person but #314 (the lost-topics upstream post, the person's exact text).
