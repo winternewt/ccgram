@@ -4,7 +4,7 @@ State as of 2026-12-02 (a reset at 170,000 tokens): the marker `main` is on upst
 `f2b13a84`), live on the bot and checked; no newer upstream tag (fetched 2026-12-01; `upstream-main` on origin
 at `ce4c307a`, two chore commits past the tag). Nothing is in flight: no merge, no gate,
 no desk question waiting on the person but #314 (the lost-topics upstream post, the person's exact text).
-The kit pin is v0.1.326 (the 2026-12-03 batch). The 2026-12-01 reflect lines are filed (kit #825 comment, #828, #829); the next fall due 2026-12-03 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
+The kit pin is v0.1.326 (the 2026-12-03 batch). The 2026-12-01 reflect lines are filed (kit #825 comment, #828, #829); the 2026-12-02 one filed as kit #859; the next fall due 2026-12-05 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
 the person's to delete. The workstation's `/data` (ntfs3) lost this file's content once (2026-11-28, all NUL,
 restored from git): after a write here, check `git hash-object` against HEAD.
 
@@ -287,8 +287,6 @@ restored from git): after a write here, check `git hash-object` against HEAD.
   commit since the last push before each push to the fork (`bin/leak-check.sh` in the kit), against the clone's
   `.leak_words` (the person's list, written 2026-11-26, git-ignored through `.git/info/exclude`). Exit 3 is never
   clean: the push waits. Before each push: `git log -p origin/main..main | grep '^+' | sh $K/bin/leak-check.sh`.
-- reflect after 2026-12-02: classes/downstream/DOWNSTREAM.md and classes/forkkeeper/FORK_KEEPER.md as of v0.1.278
-  (the fork's duties moved to fork-keeper, held beside downstream; a leak check before every push to the fork).
 - reflect after 2026-12-04: classes/base/BASE.md as of v0.1.287 (a step handed to the person is its exact action;
   a wake let go with no tool call counts as noise by itself; several seats on one person's posts claim first) and
   classes/forkkeeper/FORK_KEEPER.md as of v0.1.287 (the forge login carries `workflow`: it does here, checked
