@@ -1,7 +1,7 @@
 # Downstream seat — notes
 
-State as of 2026-12-02 (a reset at 170,000 tokens): the marker `main` is on upstream `v4.25.0` (merge
-`f2b13a84`), live on the bot and checked; no newer upstream tag (fetched 2026-12-01; `upstream-main` on origin
+State as of 2026-12-03 (a reset at 170,000 tokens): the marker `main` is on upstream `v4.25.0` (merge
+`f2b13a84`), live on the bot and checked; no newer upstream tag (fetched 2026-12-03; `upstream-main` on origin
 at `ce4c307a`, two chore commits past the tag). Nothing is in flight: no merge, no gate,
 no desk question waiting on the person but #314 (the lost-topics upstream post, the person's exact text).
 The kit pin is v0.1.326 (the 2026-12-03 batch). The 2026-12-01 reflect lines are filed (kit #825 comment, #828, #829); the 2026-12-02 one filed as kit #859; the next fall due 2026-12-05 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
