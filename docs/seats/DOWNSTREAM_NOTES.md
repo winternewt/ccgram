@@ -306,9 +306,8 @@ restored from git): after a write here, check `git hash-object` against HEAD.
   `CORRECTIONS.md`, a seat-only lesson stays in these notes).
 - reflect after 2026-12-10: classes/base/BASE.md as of v0.1.329 (the same rules in fewer words; an issue, pull
   request or desk question named where a person reads it is one link to the forge or the deployed front).
-- To file to the kit, `unattended`: the v0.1.329 link rule names no exception for a public repository's tracked
-  files; a link to a private desk item there names the private organisation, which the fork-keeper's leak check
-  refuses. Here: links in chat and on the desk, bare numbers in this fork's tracked files.
+- The v0.1.329 link rule names no exception for a public repository's tracked files: filed as kit #895
+  (2026-12-04). Meanwhile: links in chat and on the desk, bare numbers in this fork's tracked files.
 
 ## Carried from the old host's memory (it does not travel)
 
