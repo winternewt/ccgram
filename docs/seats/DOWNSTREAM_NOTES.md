@@ -4,7 +4,7 @@ State as of 2026-12-04 (a reset at 170,000 tokens): the marker `main` is on upst
 `f2b13a84`), live on the bot and checked; no newer upstream tag (fetched 2026-12-03 07:2x CET; `upstream-main` on origin
 at `ce4c307a`, two chore commits past the tag). Nothing is in flight: no merge, no gate,
 no desk question waiting on the person but #314 (the lost-topics upstream post, the person's exact text).
-The kit pin is v0.1.332 (the 2026-12-05 batch). The 2026-12-01 reflect lines are filed (kit #825 comment, #828, #829); the 2026-12-02 one filed as kit #859; the next fall due 2026-12-05 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
+The kit pin is v0.1.332 (the 2026-12-05 batch). The 2026-12-01 reflect lines are filed (kit #825 comment, #828, #829); the 2026-12-02 one filed as kit #859; the three due 2026-12-05 as kit #932, #933, #934; the next falls due 2026-12-06 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
 the person's to delete. The workstation's `/data` (ntfs3) lost this file's content once (2026-11-28, all NUL,
 restored from git): after a write here, check `git hash-object` against HEAD.
 
@@ -288,15 +288,6 @@ restored from git): after a write here, check `git hash-object` against HEAD.
   commit since the last push before each push to the fork (`bin/leak-check.sh` in the kit), against the clone's
   `.leak_words` (the person's list, written 2026-11-26, git-ignored through `.git/info/exclude`). Exit 3 is never
   clean: the push waits. Before each push: `git log -p origin/main..main | grep '^+' | sh $K/bin/leak-check.sh`.
-- reflect after 2026-12-04: classes/base/BASE.md as of v0.1.287 (a step handed to the person is its exact action;
-  a wake let go with no tool call counts as noise by itself; several seats on one person's posts claim first) and
-  classes/forkkeeper/FORK_KEEPER.md as of v0.1.287 (the forge login carries `workflow`: it does here, checked
-  2026-11-27, and the v4.25.0 merge carrying workflow files pushed).
-- reflect after 2026-12-04: classes/base/BASE.md as of v0.1.290 (a muted thread wakes only on a team person's
-  mention; the 170,000-token context notice; a seat's first post after a person's message to several seats is
-  carried to the others).
-- reflect after 2026-12-04: classes/base/BASE.md as of v0.1.292 (a hibernating repository wakes none of its seats,
-  a person's message included, until a maintainer's `pace: unset`).
 - reflect after 2026-12-05: classes/base/BASE.md as of v0.1.294 (a wish another seat filed is decided like any item;
   only a real fork sends it to the desk).
 - reflect after 2026-12-07: classes/base/BASE.md as of v0.1.303 (a wake let go in a turn that only read counts as
