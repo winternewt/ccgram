@@ -1,11 +1,11 @@
 # Downstream seat — notes
 
-State as of 2026-12-04 (a reset at 170,000 tokens): the marker `main` is on upstream `v4.25.0` (merge
-`f2b13a84`), live on the bot and checked; no newer upstream tag (fetched 2026-12-03 07:2x CET; `upstream-main` on origin
+State as of 2026-12-06 (a reset at 170,000 tokens): the marker `main` is on upstream `v4.25.0` (merge
+`f2b13a84`), live on the bot and checked; no newer upstream tag (fetched 2026-12-06 08:02 CET; `upstream-main` on origin
 at `ce4c307a`, two chore commits past the tag). Nothing is in flight: no merge, no gate,
 no desk question waiting on the person but #314 (the lost-topics upstream post, the person's exact text).
-The kit pin is v0.1.337 (moved 2026-12-06 03:3x CET). The 2026-12-01 reflect lines are filed (kit #825 comment, #828, #829); the 2026-12-02 one filed as kit #859; the three due 2026-12-05 as kit #932, #933, #934; the 2026-12-05 one as a comment on kit #654; the next falls due 2026-12-08 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
-the person's to delete. The workstation's `/data` (ntfs3) lost this file's content once (2026-11-28, all NUL,
+The kit pin is v0.1.337 (moved 2026-12-06 03:3x CET); v0.1.338 is held for the batch due 2026-12-07 01:38 CET. The 2026-12-01 reflect lines are filed (kit #825 comment, #828, #829); the 2026-12-02 one filed as kit #859; the three due 2026-12-05 as kit #932, #933, #934; the 2026-12-05 one as a comment on kit #654; the next falls due 2026-12-08 (the Seats kit section). The two v4.22.0 worktrees and the v4.25.0 merge worktree are unlocked and
+the person's to delete. The daily line: none since 2026-12-02; only notes commits landed since, not work for the repository's people, so none is posted though the watcher calls it owed. The workstation's `/data` (ntfs3) lost this file's content once (2026-11-28, all NUL,
 restored from git): after a write here, check `git hash-object` against HEAD.
 
 ## Upstream
