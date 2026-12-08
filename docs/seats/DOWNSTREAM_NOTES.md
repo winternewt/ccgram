@@ -14,7 +14,9 @@ file's content once (2026-11-28, all NUL, restored from git), so after a write h
 HEAD. The drive under `/data` returns bit-flipped pages (the workstation's sysadmin seat, 2026-12-08); this
 clone checked clean that day (fsck, every tracked file rehashed), and every local branch is on origin. On 2026-12-11
 the code clones move to a new SSD (the person's plan, recorded by that seat): push everything first, and take the new
-path when it is announced.
+path when it is announced. A notes push on 2026-12-08 went out with two leak-list matches (the check and the push were
+joined by `;`); reworded in `091ed85c`, the old commit left in history unless the person picks a rewrite (desk #666,
+default: leave it). Kit #1031 asks for a gate. Until then: leak check `&&` push, never `;`.
 
 2026-12-06: the person typed an answer to desk #577 (claude-swap/downstream's question on its kit gate) into this
 seat's window by mistake. Relayed anyway: the answer on #577, claude-swap/downstream and agents-kit/builder told in
