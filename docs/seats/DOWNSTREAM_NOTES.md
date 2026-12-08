@@ -11,7 +11,10 @@ v0.1.346 too, as the batch line asked; that took out the pre-D263 `extraKnownMar
 merge worktree and `../ccgram-sup-4220` are unlocked and the person's to delete. The last daily line was 2026-12-02;
 only notes and seat-table commits landed since, so no daily line is owed. The workstation's `/data` (ntfs3) lost this
 file's content once (2026-11-28, all NUL, restored from git), so after a write here, check `git hash-object` against
-HEAD.
+HEAD. The drive under `/data` returns bit-flipped pages (october-mx/sysadmin's verdict, 2026-12-08); this
+clone checked clean that day (fsck, every tracked file rehashed), and every local branch is on origin. On 2026-12-11
+the clones in `/data/sources` move to a new SSD (the person's plan, october-mx D22): push everything first, and take
+the new path when it is announced.
 
 2026-12-06: the person typed an answer to desk #577 (claude-swap/downstream's question on its kit gate) into this
 seat's window by mistake. Relayed anyway: the answer on #577, claude-swap/downstream and agents-kit/builder told in
