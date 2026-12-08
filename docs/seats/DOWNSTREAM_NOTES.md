@@ -7,7 +7,7 @@ upstream `v4.25.0` (merge `f2b13a84`), live on the bot and checked. No newer ups
 `upstream-main` on origin equals `upstream/main` at `ce4c307a`, two chore commits past the tag. Nothing is in flight:
 no merge, no gate. The only desk question waiting on the person is #314 (the lost-topics upstream post, which needs
 the person's exact text). The kit pin is v0.1.346 (2026-12-08, the batch). This seat ran the machine's `--machine` move to
-v0.1.346 too, as the batch line asked; that took out the pre-D263 `extraKnownMarketplaces` entry in the user settings. Reflect lines are due from 2026-12-08 (see the Seats kit section). The two v4.22.0 worktrees, the v4.25.0
+v0.1.346 too, as the batch line asked; that took out the pre-D263 `extraKnownMarketplaces` entry in the user settings. Reflect lines are next due 2026-12-10 (see the Seats kit section). The two v4.22.0 worktrees, the v4.25.0
 merge worktree and `../ccgram-sup-4220` are unlocked and the person's to delete. The last daily line was 2026-12-02;
 only notes and seat-table commits landed since, so no daily line is owed. The workstation's `/data` (ntfs3) lost this
 file's content once (2026-11-28, all NUL, restored from git), so after a write here, check `git hash-object` against
@@ -304,11 +304,7 @@ question; a gate stopping it is a kit defect or a grant request to the seat-buil
   commit since the last push before each push to the fork (`bin/leak-check.sh` in the kit), against the clone's
   `.leak_words` (the person's list, written 2026-11-26, git-ignored through `.git/info/exclude`). Exit 3 is never
   clean: the push waits. Before each push: `git log -p origin/main..main | grep '^+' | sh $K/bin/leak-check.sh`.
-- reflect after 2026-12-07: classes/base/BASE.md as of v0.1.303 (a wake let go in a turn that only read counts as
-  noise by itself; a turn that also acted, or unsure: press `nothing`, never counted twice).
-- reflect after 2026-12-08: classes/base/BASE.md as of v0.1.316 (telling a poster to rotate a leaked secret opens
-  with six red exclamation marks and names what rotating stops; the person's cross-client corrections go to a shared
-  `CORRECTIONS.md`, a seat-only lesson stays in these notes).
+- Reflected 2026-12-09: base v0.1.303 and v0.1.316, both neutral (kit #1049, #1050).
 - reflect after 2026-12-10: classes/base/BASE.md as of v0.1.329 (the same rules in fewer words; an issue, pull
   request or desk question named where a person reads it is one link to the forge or the deployed front).
 - reflect after 2026-12-11: classes/base/BASE.md as of v0.1.330 (a `done:` opens with its object: a link, commit,
