@@ -3,7 +3,7 @@
 State as of 2026-12-07, evening: **the repository is awake again.** `[repo] pace = "hibernate"` still stands in
 `.blueprints.toml` (`c7f1a573`), but the person posted `pace: unset` in the `ccgram` channel on 2026-12-07 00:47, and
 that post lifts it (`watchdog.py pace` reads it so). The seat was taken again the same evening. The marker `main` is on
-upstream `v4.25.0` (merge `f2b13a84`), live on the bot and checked. No newer upstream tag as of 2026-12-07 ~18:30 CET;
+upstream `v4.25.0` (merge `f2b13a84`), live on the bot and checked. No newer upstream tag as of 2026-12-09 ~09:00 CET (checked unattended);
 `upstream-main` on origin equals `upstream/main` at `ce4c307a`, two chore commits past the tag. Nothing is in flight:
 no merge, no gate. The only desk question waiting on the person is #314 (the lost-topics upstream post, which needs
 the person's exact text). The kit pin is v0.1.352 (2026-12-09; it was v0.1.346 from the 2026-12-08 batch). This seat ran the machine's `--machine` move to
@@ -304,6 +304,8 @@ question; a gate stopping it is a kit defect or a grant request to the seat-buil
   commit since the last push before each push to the fork (`bin/leak-check.sh` in the kit), against the clone's
   `.leak_words` (the person's list, written 2026-11-26, git-ignored through `.git/info/exclude`). Exit 3 is never
   clean: the push waits. Before each push: `git log -p origin/main..main | grep '^+' | sh $K/bin/leak-check.sh`.
+- The digest's `[watchers]` line (no seat runs the issues watcher) is a false alarm here: the fork has issues turned
+  off on the forge. Filed as kit #1058 (2026-12-09); ignore the line until it lands.
 - Reflected 2026-12-09: base v0.1.303 and v0.1.316, both neutral (kit #1049, #1050).
 - reflect after 2026-12-16: classes/base/BASE.md as of v0.1.352 (decisions ledger `docs/DECISIONS.md`, D267; `🔴 **Decision needed:**` opener for a fork asked in chat). This fork keeps none yet: the first decision of the person's that this seat acts on starts it, public like every tracked file, so their words go in only as the leak gate allows.
 - reflect after 2026-12-10: classes/base/BASE.md as of v0.1.329 (the same rules in fewer words; an issue, pull
