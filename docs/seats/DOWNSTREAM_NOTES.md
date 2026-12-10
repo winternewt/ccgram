@@ -1,22 +1,36 @@
 # Downstream seat — notes
 
-State as of 2026-12-07, evening: **the repository is awake again.** `[repo] pace = "hibernate"` still stands in
-`.blueprints.toml` (`c7f1a573`), but the person posted `pace: unset` in the `ccgram` channel on 2026-12-07 00:47, and
-that post lifts it (`watchdog.py pace` reads it so). The seat was taken again the same evening. The marker `main` is on
-upstream `v4.25.0` (merge `f2b13a84`), live on the bot and checked. No newer upstream tag as of 2026-12-09 ~09:00 CET (checked unattended);
-`upstream-main` on origin equals `upstream/main` at `ce4c307a`, two chore commits past the tag. Nothing is in flight:
-no merge, no gate. The only desk question waiting on the person is #314 (the lost-topics upstream post, which needs
-the person's exact text). The kit pin is v0.1.352 (2026-12-09; it was v0.1.346 from the 2026-12-08 batch). This seat ran the machine's `--machine` move to
-v0.1.346 too, as the batch line asked; that took out the pre-D263 `extraKnownMarketplaces` entry in the user settings. Reflect lines are next due 2026-12-10 (see the Seats kit section). The two v4.22.0 worktrees, the v4.25.0
-merge worktree and `../ccgram-sup-4220` are unlocked and the person's to delete. The last daily line was 2026-12-02;
-only notes and seat-table commits landed since, so no daily line is owed. The workstation's `/data` (ntfs3) lost this
-file's content once (2026-11-28, all NUL, restored from git), so after a write here, check `git hash-object` against
-HEAD. The drive under `/data` returns bit-flipped pages (the workstation's sysadmin seat, 2026-12-08); this
-clone checked clean that day (fsck, every tracked file rehashed), and every local branch is on origin. On 2026-12-11
-the code clones move to a new SSD (the person's plan, recorded by that seat): push everything first, and take the new
-path when it is announced. A notes push on 2026-12-08 went out with two leak-list matches (the check and the push were
-joined by `;`); reworded in `091ed85c`, the old commit left in history unless the person picks a rewrite (desk #666,
-default: leave it). Kit #1031 asks for a gate. Until then: leak check `&&` push, never `;`.
+State as of 2026-12-10, parked: **the repository hibernates again.** `[repo] pace = "hibernate"` in
+`.blueprints.toml` (`c7f1a573`) holds; the person's `pace: unset` post of 2026-12-07 no longer lifts it (the pace
+watcher: active to hibernating, 2026-12-09 ~15:50Z), and the person asked the seat to park. The marker `main` is on
+upstream `v4.25.0` (merge `f2b13a84`), live on the bot. No newer upstream tag as of 2026-12-10 13:45 CET;
+`upstream-main` on origin equals `upstream/main` at `ce4c307a`. Nothing is in flight: no merge, no gate. Patch table:
+17 open upstream-bound (all unfiled), 7 open local, 3 retired. Open desk items of this seat: #314 (the lost-topics
+upstream post, waiting on the person's exact text) and #666 (whether to rewrite pushed history to drop two leak-list
+words; default: leave it). Last daily line: 2026-12-07 (the watchdog's record); none owed.
+
+**The clone lost its git state on 2026-12-09/10, repaired 2026-12-10.** The drive under `/data` vanished from the
+machine on 2026-12-09 (no block device, `/data` empty) and came back by 2026-12-10. Seen afterwards: every local
+branch ref gone (`.git/refs/heads/` held only stale merge entries; `packed-refs` empty but its header, mtime
+2026-12-10 03:10), `.git/index` gone, and the untracked `.claude/settings.local.json` (the kit pin) gone; the
+remote-tracking refs were rewritten at 03:10 by a fetch. No cause guessed. Objects were intact (`git fsck` clean, its
+only missing object is a parent of an upstream merge that was already dangling). Repaired: `main` re-created at
+`94c0d079` (its reflog's last value, equal to `origin/main`) and the index rebuilt by `git read-tree HEAD`; the
+working tree then matched HEAD in every tracked file. Not re-created: the local branches `merge-v4.18.4`,
+`merge/v4.22.0`, `merge/v4.25.0`, all contained in `origin/main`. The 29 dangling commits are all the upstream's
+(its author and its bots, from pruned branches): nothing of the fork's own was lost. `.leak_words` and its
+`.git/info/exclude` line survived.
+
+**First step for the next holder: the kit pin file is missing.** Re-create `.claude/settings.local.json` by moving to
+the release the daily batch names (`move-to-tag.py --root <clone> --take vX`, the skill `kit-tools`); v0.1.353 was
+held for the batch of 2026-12-10 05:06 CET. Before relying on the clone, check `git status -sb` shows `main` with
+commits, and `git config core.fileMode` is `false`.
+
+The code clones move off `/data` to a new SSD on 2026-12-11 (the person's plan, recorded by the workstation's
+sysadmin seat): everything here is pushed; take the new path when it is announced. A fresh clone there needs
+`core.fileMode false`, the person's `.leak_words` (git-ignored, through `.git/info/exclude`) and the pin file; until
+`.leak_words` is in place, nothing is pushed. After each write to this file, check `git hash-object` against HEAD's
+blob once committed. Leak check `&&` push, never `;` (kit #1031 asks for a gate).
 
 2026-12-06: the person typed an answer to desk #577 (claude-swap/downstream's question on its kit gate) into this
 seat's window by mistake. Relayed anyway: the answer on #577, claude-swap/downstream and agents-kit/builder told in
@@ -247,7 +261,7 @@ question; a gate stopping it is a kit defect or a grant request to the seat-buil
 ## Patch table
 
 - In `docs/FORK.md`: 17 open upstream-bound (all unfiled), 7 open local, 3 retired (its head, as of the
-  v4.22.0 merge's reverts); unchanged by v4.23.0 to v4.25.0, which took or superseded no row.
+  v4.22.0 merge's reverts); unchanged by v4.23.0 to v4.25.0, which took or superseded no row. Read 2026-12-10.
 
 ## The bot's logs
 
